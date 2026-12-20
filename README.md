@@ -103,6 +103,10 @@ See [`SECURITY.md`](./SECURITY.md) and the auditable open-source implementations
 
 ---
 
+👉 **Not sure if you need LocalSend, KDE Connect, Blip, or CamPaste?** Use the **[Interactive Cross-Device Tool Finder](https://campaste.app/en/finder/)** or see the **[15-Tool Open-Source Benchmark](https://github.com/dll-create/awesome-cross-device-clipboard)**.
+
+---
+
 ## What's in This Repository?
 
 To keep the client-side AI bridge 100% transparent and auditable, this repository open-sources all local CLI, MCP, and Skill components under MIT:
