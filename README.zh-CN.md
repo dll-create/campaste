@@ -1,4 +1,6 @@
 # CamPaste（中文说明）
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dll-create-campaste-8372fd03/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dll-create-campaste-8372fd03)
+
 
 **手机拍一张照，约 0.3 秒端到端加密自动贴进电脑上的 Claude Code、Codex、Cursor 或 Antigravity 对话框。**
 
