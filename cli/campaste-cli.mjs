@@ -317,6 +317,16 @@ function copyAndAutoPaste(outFile, autoPaste) {
   }
 }
 
+let lastSavedMs = 0;
+let lastPasteAt = 0;
+const MIN_PASTE_GAP_MS = 550;
+
+function nextUniquePhotoMs() {
+  const now = Date.now();
+  lastSavedMs = Math.max(now, lastSavedMs + 1);
+  return lastSavedMs;
+}
+
 async function runDaemon() {
   if (ensureMacHelper() && !isGuiAppRunning()) {
     spawnSync(HELPER_BIN, ['ax-prompt'], { stdio: 'ignore' });
@@ -366,13 +376,20 @@ async function runDaemon() {
         }
         try {
           const jpeg = decryptFrame(wire, cfg.key_b64);
-          const outFile = path.join(INBOX_DIR, `photo-${Date.now()}.jpg`);
+          const outFile = path.join(INBOX_DIR, `photo-${nextUniquePhotoMs()}.jpg`);
           const latestFile = path.join(INBOX_DIR, 'latest.jpg');
           fs.writeFileSync(outFile, jpeg);
           fs.writeFileSync(latestFile, jpeg);
-          pruneInbox(10);
+          pruneInbox(20);
 
+          if (cfg.auto_paste && lastPasteAt > 0) {
+            const gap = Date.now() - lastPasteAt;
+            if (gap < MIN_PASTE_GAP_MS) {
+              await new Promise((r) => setTimeout(r, MIN_PASTE_GAP_MS - gap));
+            }
+          }
           copyAndAutoPaste(outFile, cfg.auto_paste);
+          if (cfg.auto_paste) lastPasteAt = Date.now();
           if (blobId) {
             await fetch(`${base}/api/relay/${cfg.room_id}/ack/${blobId}`, {
               method: 'POST',

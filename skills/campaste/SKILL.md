@@ -35,5 +35,5 @@ curl -fsSL https://campaste.app/install.sh | bash
   ```bash
   node ~/.campaste/campaste-cli.mjs route auto
   ```
-- **Read the latest snapped phone photo directly into agent context**:
-  Read `~/.campaste/inbox/latest.jpg` using your file/image viewer tool (or call MCP tool `get_latest_phone_photo`).
+- **Read the latest snapped phone photo(s) directly into agent context**:
+  Prefer calling MCP tool `get_latest_phone_photo` (omit `count` so multi-photo bursts sent together are automatically returned in chronological order). If reading `~/.campaste/inbox/` directly via file tools, list `~/.campaste/inbox/photo-*.jpg` sorted by timestamp and read all photos from the latest burst (within 15s of the newest file) rather than only `latest.jpg`.
