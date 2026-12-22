@@ -477,8 +477,16 @@ if (cmd === 'daemon') {
     tier: lic.valid ? 'pro' : (r?.tier || 'free'),
     usedToday: r?.usedToday ?? 0,
     dailyLimit: r?.dailyLimit ?? 5,
+    upgradeUrl: 'https://campaste.app/?src=cli#purchase',
     inboxDir: INBOX_DIR,
   }, null, 2));
+} else if (cmd === 'upgrade' || cmd === 'buy') {
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  const isCn = /Shanghai|Chongqing|Beijing|Harbin|Urumqi/i.test(tz);
+  const buyUrl = isCn ? 'https://campaste.app/zh-cn/?src=cli#purchase' : 'https://campaste.app/?src=cli#purchase';
+  console.log('Opening CamPaste Pro Launch Special checkout:', buyUrl);
+  if (process.platform === 'darwin') spawnSync('open', [buyUrl], { stdio: 'ignore' });
+  else if (process.platform === 'win32') spawnSync('cmd', ['/c', 'start', '', buyUrl], { stdio: 'ignore' });
 } else {
-  console.log('Usage: campaste qr | status | activate <CAM1.xxx> | route <auto|cn|global> | daemon');
+  console.log('Usage: campaste qr | status | upgrade | activate <CAM1.xxx> | route <auto|cn|global> | daemon');
 }
