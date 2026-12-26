@@ -7,6 +7,8 @@
 [![License: MIT](https://img.shields.io/badge/CLI%20%26%20MCP-MIT-blue?style=flat-square)](./LICENSE)
 [![Platforms](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20iOS%20%7C%20Android-4b5563?style=flat-square)](https://campaste.app/en/)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dll-create-campaste-8372fd03/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dll-create-campaste-8372fd03)
+
 [**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**Official Website & Downloads →**](https://campaste.app/en/)
 
 ![CamPaste — Phone Camera to Desktop AI Coding Agent](./assets/preview.jpg)
