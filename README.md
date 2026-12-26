@@ -103,7 +103,9 @@ See [`SECURITY.md`](./SECURITY.md) and the auditable open-source implementations
 
 ---
 
-👉 **Not sure if you need LocalSend, KDE Connect, Blip, or CamPaste?** Use the **[Interactive Cross-Device Tool Finder](https://campaste.app/en/finder/)** or see the **[15-Tool Open-Source Benchmark](https://github.com/dll-create/awesome-cross-device-clipboard)**.
+👉 **Not sure if you need LocalSend, KDE Connect, Blip, or CamPaste?** Use the **[Interactive Cross-Device Tool Finder](https://campaste.app/finder/)** or see the **[15-Tool Open-Source Benchmark](https://github.com/dll-create/awesome-cross-device-clipboard)**.
+
+👉 **Looking for E-commerce Returns, Warehouse QC, Repair Tickets & Paper Receipts?** See the zero-jargon **[CamPaste Operations & Tickets Edition](https://campaste.app/tickets/)**.
 
 ---
 
@@ -122,6 +124,6 @@ To keep the client-side AI bridge 100% transparent and auditable, this repositor
 ## Pricing (Free Forever Tier + One-Time Pro)
 
 - **CamPaste Free ($0)**: **5 encrypted photos every day**, forever. Full 2048px clarity, Auto-Paste, and AI Direct-Read MCP included. No account required.
-- **CamPaste Pro ($19 one-time lifetime)**: Unlimited daily photos across Wi-Fi & 5G, up to **3 computers (macOS + Windows)** per license key. Zero subscriptions.
+- **CamPaste Pro ($9.9 Early Bird one-time lifetime, 50% OFF regular $19.9)**: Unlimited daily photos across Wi-Fi & 5G, up to **3 computers (macOS + Windows)** per license key. Zero subscriptions.
 
-👉 **Get CamPaste & Pro Lifetime at [https://campaste.app/en/](https://campaste.app/en/)**
+👉 **Get CamPaste & Pro Lifetime at [https://campaste.app/](https://campaste.app/)**

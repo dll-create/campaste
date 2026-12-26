@@ -56,6 +56,7 @@ curl -fsSL https://campaste.app/install.sh | bash
 ## 免费额度与终身版
 
 - **免费版（¥0）**：每天免费 **5 张**端到端加密高清传图，长期有效，无需注册账号。
-- **CamPaste Pro 终身买断版**：不限次数跨 Wi-Fi / 5G 传图，单个激活码最多绑定 **3 台电脑（Mac + Win 通用）**，一次买断无月费。
+- **CamPaste Pro 终身买断版（早鸟 4 折 ¥19.9，原价 ¥49 / 国际版 US$9.9）**：不限次数跨 Wi-Fi / 5G 传图，单个激活码最多绑定 **3 台电脑（Mac + Win 通用）**，一次买断无月费。
 
-👉 **立即访问官网：[https://campaste.app/](https://campaste.app/)**
+👉 **开发者 / AI 版官网：[https://campaste.app/zh-cn/](https://campaste.app/zh-cn/)**
+👉 **电商退货、仓库质检、维修工单与发票专版：[https://campaste.app/zh-cn/tickets/](https://campaste.app/zh-cn/tickets/)**
